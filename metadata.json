@@ -1,0 +1,6 @@
+{
+  "name": "MK Motors",
+  "description": "Electric scooters with Lithium-ion and Lead-acid battery options starting from ₹45,000 in Ponneri, Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
